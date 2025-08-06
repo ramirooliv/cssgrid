@@ -1,0 +1,97 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Indie+Flower&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Mozilla+Text:wght@200..700&family=Playwrite+NG+Modern:wght@100..400&display=swap');
+
+body{
+    height: 130vh;
+    width: 100vw;
+    overflow-x: hidden;
+}
+header{
+    background: orangered;
+    width:100%;
+    height: 20vh;
+
+}
+
+main{
+    display: grid;
+    grid-template-columns: 1fr;
+    height: 80vh;
+}
+
+.parte1{
+    width: 100vw;
+    height: 50vh;
+    background: rgb(223, 108, 127);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.parte2{
+    width:100vw;
+    height: 50vh;
+    background:rgb(223, 108, 127) ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+    
+   
+
+}
+
+footer{
+  display: none;
+}
+
+.foto{
+    height: 330px;
+    width: 350px;
+}
+
+
+.foto img{
+    width:100%;
+    height: 100%;
+}
+
+.caixadetexto{
+    width:350px;
+    height: 300px;
+   
+    font-family: "Mozilla Text", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 18px;
+    text-align: center;
+    
+
+
+}
+
+.rodape{
+    height: 300px;
+    width:100vw;
+    background: greenyellow;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.dt{
+    height: 100px;
+    width: 250px;
+    background: white;
+    margin-top: 130px;
+}
+
+
+
+
+
+
+
+
